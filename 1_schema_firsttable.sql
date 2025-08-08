@@ -1,0 +1,8 @@
+CREATE SCHEMA pokequeue;
+
+CREATE TABLE pokequeue.MESSAGES(
+    id INT IDENTITY(1,1) PRIMARY KEY,
+    [message] VARCHAR(255) NOT NULL
+);
+
+INSERT INTO pokequeue.MESSAGES ([message]) VALUES ('SISTEMAS EXPERTOS');
